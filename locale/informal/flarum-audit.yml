@@ -16,6 +16,8 @@ flarum-audit:
       viewLimited: 'Ver registro de auditoría limitado'
     settings:
       limitedIpAddress: 'Ver dirección IP'
+    tabs:
+      log: Registro
   forum:
     link:
       actor-audit: 'Registro de auditoría (usuario como actor)'
