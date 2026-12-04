@@ -7,7 +7,9 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
-* [`flarum/audit`](https://github.com/flarum/audit) (2 added, 94% complete)
+* [`ernestdefoe/detour`](https://github.com/ernestdefoe/detour) (2 changed, 100% complete)
+* [`ernestdefoe/digest-mail`](https://github.com/ernestdefoe/digest-mail) (40 added, 2 changed, 95% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (12 added, 99% complete)
 
 
 All changes: [2.0.6...2.0.7](https://github.com/flarum-lang/spanish/compare/2.0.6...2.0.7).
