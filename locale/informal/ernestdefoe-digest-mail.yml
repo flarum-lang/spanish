@@ -102,6 +102,7 @@ ernestdefoe-digest-mail:
       content_limits: 'Límites de contenido'
       cron_setup: 'Configuración de Cron'
       digest_section_order: 'Orden de secciones del resumen'
+      email_style: 'Estilo del correo'
       extension_integrations: 'Integraciones de extensiones'
       last_sent: 'Último envío'
       queue_settings: 'Configuración de la cola'
@@ -326,6 +327,7 @@ ernestdefoe-digest-mail:
       weekly_day_help: 'Día de la semana en el que se envían los resúmenes semanales.'
       weekly_day_label: 'Resumen semanal — día de envío'
     stats:
+      can_get_digests: 'Miembros que pueden recibir resúmenes'
       col_datetime: 'Fecha y hora'
       col_frequency: Frecuencia
       col_sent: Enviados
@@ -336,20 +338,39 @@ ernestdefoe-digest-mail:
       last_sent_prefix: 'Último envío: '
       loading: Cargando…
       loading_statistics: 'Cargando estadísticas…'
+      members_of_total: '{confirmed} de {total} miembros.'
       never: Nunca
       next: Sig.
       no_data_loaded: 'No se cargaron datos.'
       no_send_history: 'Aún no hay historial de envíos. El historial se registra a partir de esta versión.'
       no_subscribers_found: 'No se encontraron suscriptores.'
-      of_confirmed_members: 'de miembros confirmados'
+      of_confirmed_members: 'de los miembros que pueden recibir resúmenes'
       page_of: 'Página {page} de {total} — {count} en total'
       pct_of_subscribers: '{pct}% de suscriptores'
       prev: Ant.
       subscribers: Suscriptores
+      subscribers_hint: 'eligieron recibir un resumen'
       subscription_rate: 'Tasa de suscripción'
       total_members: 'Total de miembros'
+      unconfirmed_members: '{count, plural, one {# no ha confirmado correo.} other {# no han confirmado correo.}}'
       user_count: '{count, plural, one{# usuario} other{# usuarios}}'
       view: Ver
+    style:
+      accent_help: 'Botones en el correo. Déjelo vacío para usar el color principal del foro.'
+      accent_label: 'Color destacado'
+      accent_reset: 'Usar el color del foro'
+      best_replies_help: 'Cantidad de respuestas con más «Me gusta» del período a mostrar. Requiere «Me gusta». 0 las oculta.'
+      best_replies_label: 'Mejores respuestas'
+      classic: Clásico
+      discourse: 'Inspirado en Discourse'
+      header_help: 'El título del foro se muestra cuando no hay logo.'
+      header_label: Cabecera
+      header_logo: 'Logo del foro'
+      header_title: 'Título del foro'
+      popular_help: 'Cantidad de discusiones más activas del período con tarjeta completa. 0 no muestra ninguna.'
+      popular_label: 'Discusiones populares'
+      style_help: '«Clásico» es el diseño original. «Inspirado en Discourse» muestra las estadísticas del período sobre el color principal de su foro y presenta las discusiones populares en tarjetas, con las mejores respuestas en globos de diálogo.'
+      style_label: 'Estilo del resumen'
     tabs:
       order: 'Orden del resumen'
       server: 'Configuración del servidor'

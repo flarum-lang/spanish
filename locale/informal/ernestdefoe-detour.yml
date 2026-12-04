@@ -29,7 +29,7 @@ ernestdefoe-detour:
       col_hits: Accesos
       col_seen: 'Último acceso'
       col_url: Dirección
-      covered: 'redirigido por #{id}'
+      covered: 'coincide con la regla #{id}'
       delete: Eliminar
       empty: 'No hay registros. Todas las direcciones solicitadas existen en el foro.'
       export: 'Exportar CSV'
