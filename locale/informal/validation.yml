@@ -53,6 +53,7 @@ validation:
   exists: 'El :attribute seleccionado es inválido.'
   extensions: 'El campo :attribute debe contener una de las siguientes extensiones :values.'
   file: 'El campo :attribute debe ser un archivo.'
+  file_too_large: 'El :attribute es muy largo.'
   filled: 'El campo :attribute debe tener un valor.'
   gt:
     array: 'El campo :attribute debe tener más de :value ítems.'
