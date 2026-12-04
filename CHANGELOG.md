@@ -5,6 +5,11 @@ CHANGELOG
 2.0.7 (XXXX-XX-XX)
 ------------------
 
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
 **Updated translations for extensions**:
 
 * [`ernestdefoe/detour`](https://github.com/ernestdefoe/detour) (2 changed, 100% complete)
