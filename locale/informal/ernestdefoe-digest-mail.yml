@@ -364,7 +364,9 @@ ernestdefoe-digest-mail:
       classic: Clásico
       discourse: 'Inspirado en Discourse'
       excerpts_help: 'El inicio de la primera publicación de cada discusión popular, debajo de su título.'
+      excerpts_hide: Ocultar
       excerpts_label: Extractos
+      excerpts_show: Mostrar
       header_help: 'El título del foro se muestra cuando no hay logo.'
       header_label: Cabecera
       header_logo: 'Logo del foro'
@@ -385,6 +387,7 @@ ernestdefoe-digest-mail:
       frequency_label: Frecuencia
       heading: 'Enviar correo de prueba'
       help: 'Permite enviar un correo de resumen de prueba a cualquier dirección.Genera el contenido basado en lo que su cuenta puede visualizar, sin alterar los envíos programados ni los tokens de cancelación de suscripción.'
+      preview_button: 'Vista previa en el navegador'
       send_button: 'Enviar correo de prueba'
       sending_button: Enviando…
       success: '¡Enviado! Verifique {email} para ver el resumen {frequency}.'
@@ -440,6 +443,30 @@ ernestdefoe-digest-mail:
       rarest_count_singular: 'Solo {count} miembro posee esta insignia'
     button:
       visit: 'Visitar {forum}'
+    discourse:
+      best_replies: 'Mejores respuestas'
+      footer_notice: 'Recibe este mensaje porque eligió un resumen {frequency} de {forum}.'
+      greeting: 'Aquí tiene su {period} en {forum}, {name}'
+      likes_one: '{count} «Me gusta»'
+      likes_other: '{count} «Me gusta»'
+      more_new: 'Más nuevas discusiones'
+      people_one: '{count} persona'
+      people_other: '{count} personas'
+      popular: 'Populares en {period}'
+      preheader: 'Discusiones populares, mejores respuestas y nuevos miembros en {forum} este {period}.'
+      read_reply: 'Leer la respuesta'
+      replies_one: '{count} respuesta'
+      replies_other: '{count} respuestas'
+      say_hello_one: 'Saludar a nuestros nuevos miembros'
+      say_hello_other: 'Saludar a {count} nuevos miembros'
+      started: 'iniciada {time_ago}'
+      stat_discussions_one: 'nueva discusión'
+      stat_discussions_other: 'nuevas discusiones'
+      stat_members_one: 'nuevo miembro'
+      stat_members_other: 'nuevos miembros'
+      stat_replies_one: Respuesta
+      stat_replies_other: Respuestas
+      stat_unread: 'sin leer para usted'
     document_title: '{forum} — Su resumen {frequency}'
     favorites:
       unknown_author: Desconocido
@@ -490,11 +517,11 @@ ernestdefoe-digest-mail:
     members:
       joined: 'Se unió {time_ago}'
     meta:
-      by: 'Por {user}'
+      by: 'Por {name}'
       last_activity: 'Última actividad {time_ago}'
-      last_reply_by: 'Última respuesta por {user}'
+      last_reply_by: 'Última respuesta por {name}'
       started: 'Iniciada {time_ago}'
-      started_by: 'Iniciada por {user}'
+      started_by: 'Iniciada por {name}'
     period:
       daily: día
       monthly: mes
