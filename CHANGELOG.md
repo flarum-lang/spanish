@@ -2,6 +2,24 @@ CHANGELOG
 =========
 
 
+2.0.7 (XXXX-XX-XX)
+------------------
+
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
+**Updated translations for extensions**:
+
+* [`ernestdefoe/detour`](https://github.com/ernestdefoe/detour) (2 changed, 100% complete)
+* [`ernestdefoe/digest-mail`](https://github.com/ernestdefoe/digest-mail) (96 added, 8 changed, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (12 added, 99% complete)
+
+
+All changes: [2.0.6...2.0.7](https://github.com/flarum-lang/spanish/compare/2.0.6...2.0.7).
+
+
 2.0.6 (2026-11-30)
 ------------------
 
