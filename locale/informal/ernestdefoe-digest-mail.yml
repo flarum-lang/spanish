@@ -363,6 +363,8 @@ ernestdefoe-digest-mail:
       best_replies_label: 'Mejores respuestas'
       classic: Clásico
       discourse: 'Inspirado en Discourse'
+      excerpts_help: 'El inicio de la primera publicación de cada discusión popular, debajo de su título.'
+      excerpts_label: Extractos
       header_help: 'El título del foro se muestra cuando no hay logo.'
       header_label: Cabecera
       header_logo: 'Logo del foro'
