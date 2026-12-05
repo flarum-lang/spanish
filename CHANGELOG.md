@@ -13,7 +13,7 @@ CHANGELOG
 **Updated translations for extensions**:
 
 * [`ernestdefoe/detour`](https://github.com/ernestdefoe/detour) (2 changed, 100% complete)
-* [`ernestdefoe/digest-mail`](https://github.com/ernestdefoe/digest-mail) (44 added, 2 changed, 95% complete)
+* [`ernestdefoe/digest-mail`](https://github.com/ernestdefoe/digest-mail) (96 added, 8 changed, 100% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (12 added, 99% complete)
 
 
