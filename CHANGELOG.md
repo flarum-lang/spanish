@@ -22,7 +22,7 @@ CHANGELOG
 * [`ernestdefoe/digest-mail`](https://github.com/ernestdefoe/digest-mail) (96 added, 8 changed, 100% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (12 added, 99% complete)
 * [`fof/analytics`](https://github.com/FriendsOfFlarum/analytics) (20 added, 100% complete)
-* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (8 changed, 86% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (8 changed, 84% complete)
 
 
 All changes: [2.0.6...2.0.7](https://github.com/flarum-lang/spanish/compare/2.0.6...2.0.7).
