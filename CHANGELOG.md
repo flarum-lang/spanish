@@ -20,7 +20,7 @@ CHANGELOG
 
 * [`ernestdefoe/detour`](https://github.com/ernestdefoe/detour) (2 changed, 100% complete)
 * [`ernestdefoe/digest-mail`](https://github.com/ernestdefoe/digest-mail) (96 added, 8 changed, 100% complete)
-* [`flarum/audit`](https://github.com/flarum/audit) (12 added, 99% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (12 added, 97% complete)
 * [`fof/analytics`](https://github.com/FriendsOfFlarum/analytics) (20 added, 100% complete)
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (8 changed, 84% complete)
 
