@@ -2,6 +2,32 @@ CHANGELOG
 =========
 
 
+2.0.7 (2026-12-11)
+------------------
+
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
+**Added support for new extensions**:
+
+* [`ernestdefoe/flarum-facebook-post`](https://github.com/ernestdefoe/flarum-facebook-post) (100% complete)
+* [`fof/amazon-affiliation`](https://github.com/FriendsOfFlarum/amazon-affiliation) (100% complete)
+
+
+**Updated translations for extensions**:
+
+* [`ernestdefoe/detour`](https://github.com/ernestdefoe/detour) (2 changed, 100% complete)
+* [`ernestdefoe/digest-mail`](https://github.com/ernestdefoe/digest-mail) (96 added, 8 changed, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (12 added, 97% complete)
+* [`fof/analytics`](https://github.com/FriendsOfFlarum/analytics) (20 added, 100% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (8 changed, 82% complete)
+
+
+All changes: [2.0.6...2.0.7](https://github.com/flarum-lang/spanish/compare/2.0.6...2.0.7).
+
+
 2.0.6 (2026-11-30)
 ------------------
 
