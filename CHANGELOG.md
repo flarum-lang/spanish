@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+1.13.6 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`kbexit/discussion-banners`](https://linkrobins.com/Karl/flarum-discussion-banners.git) (98% complete)
+
+
+All changes: [1.13.5...1.13.6](https://github.com/flarum-lang/spanish/compare/1.13.5...1.13.6).
+
+
 1.13.5 (2026-11-23)
 -------------------
 
