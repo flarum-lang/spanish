@@ -2,6 +2,22 @@ CHANGELOG
 =========
 
 
+2.0.8 (XXXX-XX-XX)
+------------------
+
+**Added support for new extensions**:
+
+* [`kbexit/discussion-banners`](https://linkrobins.com/KBExit/flarum-discussion-banners.git) (100% complete)
+
+
+**Updated translations for extensions**:
+
+* [`flectar/flarum-turnstile`](https://github.com/flectar/flarum-ext-turnstile) (18 changed, 100% complete)
+
+
+All changes: [2.0.7...2.0.8](https://github.com/flarum-lang/spanish/compare/2.0.7...2.0.8).
+
+
 2.0.7 (2026-12-11)
 ------------------
 
