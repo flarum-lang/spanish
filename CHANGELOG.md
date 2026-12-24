@@ -7,7 +7,7 @@ CHANGELOG
 
 **Added support for new extensions**:
 
-* [`kbexit/discussion-banners`](https://linkrobins.com/Karl/flarum-discussion-banners.git) (100% complete)
+* [`kbexit/discussion-banners`](https://linkrobins.com/KBExit/flarum-discussion-banners.git) (100% complete)
 
 
 **Updated translations for extensions**:
